@@ -1,5 +1,18 @@
 {
   "products": {
+    "trendy:/caja-calendario-ninas-ccn2861/p": {
+      "key": "trendy:/caja-calendario-ninas-ccn2861/p",
+      "store": "Trendy (tienda oficial)",
+      "name": "Caja Calendario Niñas Ref CCN2861",
+      "link": "https://www.maquillajetrendyshop.com/caja-calendario-ninas-ccn2861/p",
+      "image": "https://b2ctrendy.vteximg.com.br/arquivos/ids/164729/STN-CCN2861-1.jpg?v=639325991000700000",
+      "price": 40000,
+      "list_price": null,
+      "available": true,
+      "qty": 381,
+      "description": "Caja Calendario Niñas Ref CCN2861 ¡El detalle más dulce para las Mini Trendy Lovers! Descubre el Calendario Candy Trendy para maquillaje para niñas, una caja llena de color y 10 sorpresas para jugar, crear y dejar volar la imaginación. Incluye accesorios para el cabello, un caucho, dos moños y una peinilla, un espejo, una agenda argollada y una cartuchera, además de cuatro productos de maquillaje: bálsamo labial con aroma a uva, brillo labial con olor a fresa, esmalte para uñas y sombras para ojos. Un regalo divertido para disfrutar cada descubrimiento y sumar momentos especiales.",
+      "release": "2026-11-12T00:00:00Z"
+    },
     "novaventa:/calendario-de-adviento-trendy-landia-53352/p": {
       "key": "novaventa:/calendario-de-adviento-trendy-landia-53352/p",
       "store": "Novaventa",
@@ -15,6 +28,10 @@
     }
   },
   "history": [
+    {
+      "t": "11/12/2026 06:33 PM",
+      "msg": "🆕 Producto nuevo publicado\n🚨 ¡YA SE PUEDE COMPRAR!\n\nCaja Calendario Niñas Ref CCN2861\nTrendy (tienda oficial)\nPrecio: $40.000\nEstado: ✅ DISPONIBLE (381 unid.)\nhttps://www.maquillajetrendyshop.com/caja-calendario-ninas-ccn2861/p"
+    },
     {
       "t": "18/11/2026 10:09 AM",
       "msg": "👻 Ya no aparece en el catálogo: Calendario de Adviento Wonderland – Edición Luxury (Trendy (tienda oficial))"
@@ -58,10 +75,10 @@
   ],
   "failures": {
     "Novaventa": {
-      "count": 10,
+      "count": 11,
       "error": "https://novaventa.com/api/io/_v/api/intelligent-search/product_search/?query=calendario%20adviento%20trendy&count=50: la respuesta no son datos JSON; https://novaventa.com/calendario-de-adviento-trendy-landia-53352/p: no se pudo leer el producto de la página"
     }
   },
   "initialized": true,
-  "last_check": "11/12/2026 12:53 AM"
+  "last_check": "11/12/2026 06:33 PM"
 }
