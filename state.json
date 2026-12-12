@@ -9,7 +9,7 @@
       "price": 40000,
       "list_price": null,
       "available": true,
-      "qty": 381,
+      "qty": 9,
       "description": "Caja Calendario Niñas Ref CCN2861 ¡El detalle más dulce para las Mini Trendy Lovers! Descubre el Calendario Candy Trendy para maquillaje para niñas, una caja llena de color y 10 sorpresas para jugar, crear y dejar volar la imaginación. Incluye accesorios para el cabello, un caucho, dos moños y una peinilla, un espejo, una agenda argollada y una cartuchera, además de cuatro productos de maquillaje: bálsamo labial con aroma a uva, brillo labial con olor a fresa, esmalte para uñas y sombras para ojos. Un regalo divertido para disfrutar cada descubrimiento y sumar momentos especiales.",
       "release": "2026-11-12T00:00:00Z"
     },
@@ -75,10 +75,10 @@
   ],
   "failures": {
     "Novaventa": {
-      "count": 11,
+      "count": 12,
       "error": "https://novaventa.com/api/io/_v/api/intelligent-search/product_search/?query=calendario%20adviento%20trendy&count=50: la respuesta no son datos JSON; https://novaventa.com/calendario-de-adviento-trendy-landia-53352/p: no se pudo leer el producto de la página"
     }
   },
   "initialized": true,
-  "last_check": "11/12/2026 06:33 PM"
+  "last_check": "12/12/2026 09:49 AM"
 }
