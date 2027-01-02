@@ -74,10 +74,10 @@
   ],
   "failures": {
     "Novaventa": {
-      "count": 77,
+      "count": 78,
       "error": "https://novaventa.com/api/io/_v/api/intelligent-search/product_search/?query=calendario%20adviento%20trendy&count=50: la respuesta no son datos JSON; https://novaventa.com/calendario-de-adviento-trendy-landia-53352/p: no se pudo leer el producto de la página"
     }
   },
   "initialized": true,
-  "last_check": "02/01/2027 01:20 AM"
+  "last_check": "02/01/2027 10:21 AM"
 }
